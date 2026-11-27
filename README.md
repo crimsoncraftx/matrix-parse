@@ -1,2 +1,5 @@
 # matrix-parse
-Lightweight Godot utilities and helpers (matrix-parse)
+
+Lightweight `Godot` utilities maintained by @crimsoncraftx.
+
+- Focus: Bridging product ideas and solid engineering execution.
